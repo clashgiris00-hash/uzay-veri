@@ -6,7 +6,8 @@ Bütün görüntüler oyun için yeniden örneklendi, renkleri ve boyutları de�
 |---|---|---|
 | gunes, merkur, venus, dunya, ay, mars, uranus, saturn/halka | Solar System Scope, https://www.solarsystemscope.com/textures/ | CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ |
 | jupiter, saturn, ganymede, triton, titan (yüzey), phobos | Celestia projesi, https://github.com/CelestiaProject/CelestiaContent | CC BY 3.0, https://creativecommons.org/licenses/by/3.0/ |
-| io, neptun, titan (bulut) | Celestia projesi | CC BY 4.0 |
+| io, titan (bulut) | Celestia projesi | CC BY 4.0 |
+| neptun | Celestia projesi ve Solar System Scope haritalarından karıştırıldı | CC BY 4.0 |
 | deimos | Celestia projesi | CC0 1.0 |
 | miranda, titania | Celestia projesi | **CC BY-SA 4.0**, https://creativecommons.org/licenses/by-sa/4.0/ (buradaki uyarlamalar da aynı lisanstadır) |
 | ay, mars yükseklikleri | NASA / USGS, LOLA ve MOLA ölçümleri | Kamu malı |
